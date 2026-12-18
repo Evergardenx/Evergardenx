@@ -1,6 +1,6 @@
 # 💫 About Me:
 🔭 I’m currently working on freelancer developer<br>👯 I’m looking to collaborate on software testing-related<br>🤝I'm looking for help with web development<br>🌱 I’m currently learning python<br>💬 Ask me about computer systems<br>
-![213842977-7fc843a1-9d99-4162-853e-53a088d9683f](https://github.com/Evergardenx/Evergardenx/assets/105604658/39a3e98e-6065-4c9a-9855-7d9aaf37d8b7)
+
 
 ## 🌐 Socials:
 
